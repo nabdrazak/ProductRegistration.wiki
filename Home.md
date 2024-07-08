@@ -19,11 +19,11 @@ Server Port : 9009
 > [PUT]
 > [DELETE]
 
-Type of Exceptions
+## Type of Exceptions
 1) Product Not Found Exception
 2) Duplicate Id Exception
 
-Function Details
+## Function Details
 1) GET
     Url  :  http://localhost:9009/products/
 2) GET BY ID
@@ -43,7 +43,7 @@ Function Details
     Available Exceptions
         * Product Not Found Exception
 
-Sample Data For Some Functions
+## Sample Data For Some Functions
 1. Post
     `{"products":[{"id":"9","name":"Sticky Bean"},{"id":"10","name":"PineApples"}]}`
 2. Put
@@ -52,7 +52,7 @@ Sample Data For Some Functions
     `}`
 
 
-Test At Postman
+## Test At Postman
 1) POST
 ![image](https://github.com/nabdrazak/ProductRegistration/assets/13074850/2080832e-a44f-4c10-b6b8-4d6b54815a47)
 
