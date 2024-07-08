@@ -13,9 +13,9 @@ Functional Testing
 1) Test Product using Postman
 2) Main URL http://localhost:9009/products/
 3) Functions
-> GET
-> GET WITH ID
-> POST
-> PUT
-> DELETE
+> [GET]
+> [GET BY ID]
+> [POST]
+> [PUT]
+> [DELETE]
 
