@@ -42,3 +42,11 @@ Function Details
     Url  :  http://localhost:9009/products/9
     Available Exceptions
         * Product Not Found Exception
+
+Sample Data For Some Functions
+1. Post
+    {"products":[{"id":"9","name":"Sticky Bean"},{"id":"10","name":"PineApples"}]}
+2. Put
+    `{`
+       ` "name":"Dragon Fruit"`
+    `}`
