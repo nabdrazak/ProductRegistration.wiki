@@ -53,7 +53,7 @@
     `}`
 
 
-## Test At Postman
+## Test Functions With Postman
 1) POST
 ![image](https://github.com/nabdrazak/ProductRegistration/assets/13074850/2080832e-a44f-4c10-b6b8-4d6b54815a47)
 
