@@ -6,6 +6,7 @@
 3) Slf4j
 4) JUnit
 5) Mockito
+6) Static Data Structure
 
 ## Product Details
 1) Server Port : 9009
