@@ -1,6 +1,6 @@
 # Welcome to the ProductRegistration wiki!
 
-Product Technologies
+## Product Technologies
 1) Spring Boot
 2) Java 17
 3) Slf4j
@@ -9,7 +9,7 @@ Product Technologies
 
 Server Port : 9009
 
-Functional Testing
+## Functional Testing
 1) Test Product using Postman
 2) Main URL http://localhost:9009/products/
 3) Functions
