@@ -1,4 +1,4 @@
-Welcome to the ProductRegistration wiki!
+# Welcome to the ProductRegistration wiki!
 
 Product Technologies
 1) Spring Boot
