@@ -45,7 +45,7 @@ Function Details
 
 Sample Data For Some Functions
 1. Post
-    {"products":[{"id":"9","name":"Sticky Bean"},{"id":"10","name":"PineApples"}]}
+    `{"products":[{"id":"9","name":"Sticky Bean"},{"id":"10","name":"PineApples"}]}`
 2. Put
     `{`
        ` "name":"Dragon Fruit"`
