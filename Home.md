@@ -19,3 +19,26 @@ Functional Testing
 > [PUT]
 > [DELETE]
 
+Type of Exceptions
+1) Product Not Found Exception
+2) Duplicate Id Exception
+
+Function Details
+1) GET
+    Url  :  http://localhost:9009/products/
+2) GET BY ID
+    Url  :  http://localhost:9009/products/9
+    Available Exceptions
+        * Product Not Found Exception
+3) POST
+    Url  :  http://localhost:9009/products/
+    Available Exceptions
+        * Duplicate Id Exception
+4) PUT
+    Url  :  http://localhost:9009/products/9
+    Available Exceptions
+        * Product Not Found Exception
+5) DELETE
+    Url  :  http://localhost:9009/products/9
+    Available Exceptions
+        * Product Not Found Exception
