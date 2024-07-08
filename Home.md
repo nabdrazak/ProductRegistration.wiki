@@ -56,3 +56,8 @@ Test At Postman
 1) GET
     
 ![image](https://github.com/nabdrazak/ProductRegistration/assets/13074850/2080832e-a44f-4c10-b6b8-4d6b54815a47)
+
+2) GET BY ID
+![image](https://github.com/nabdrazak/ProductRegistration/assets/13074850/a7302146-02b6-4a55-a3ca-1ff8875ea57d)
+
+3) POST
