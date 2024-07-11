@@ -1,5 +1,11 @@
 # Welcome to the ProductRegistration wiki!
 
+## Code URL
+https://github.com/nabdrazak/ProductRegistration
+
+## Template Project
+https://github.com/nabdrazak/ProductRegistrationTemplate/wiki
+
 ## Product Technologies
 1) Spring Boot
 2) Java 17
